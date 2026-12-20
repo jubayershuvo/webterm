@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# large Debian images (never commit these)
+/public/rootfs/**/*.zip
+/public/rootfs/**/*.img
+/public/rootfs/**/*.qcow2
+/public/rootfs/**/initrd
+/public/rootfs/**/kernel
